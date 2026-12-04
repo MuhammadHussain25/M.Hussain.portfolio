@@ -1,6 +1,6 @@
 const EMAIL='hussainwork25@gmail.com';
 // Contact form: paste your free access key from https://web3forms.com (sign up with the email that should receive messages).
-const W3F_KEY='YOUR_WEB3FORMS_ACCESS_KEY';
+const W3F_KEY='8fa22115-a0f8-40fe-9032-58c4dc109bd0';
 
 const P=[
   {
