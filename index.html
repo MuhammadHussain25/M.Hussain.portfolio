@@ -1,0 +1,95 @@
+<!doctype html>
+<html lang="en" data-theme="dark">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Muhammad Hussain — Web Developer Portfolio</title>
+<meta name="description" content="Portfolio of Hussain, showcasing web projects including MZG Connect and Flavor Bazzar.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,700&family=JetBrains+Mono:wght@400;500&family=Plus+Jakarta+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<header class="nav"><div class="wrap nav-in">
+  <a href="#top" class="brand">hussain</a>
+  <nav class="links" id="links" aria-label="Primary"><a href="#work">Work</a><a href="#about">About</a><a href="#contact">Contact</a></nav>
+  <div class="nav-r">
+    <button class="btn dark sm" data-contact>Get in Touch ↗</button>
+    <button class="icon" id="theme" aria-label="Toggle theme">☀</button>
+    <button class="icon menu" id="menu" aria-label="Menu" aria-expanded="false">☰</button>
+  </div>
+</div></header>
+
+<main>
+<section id="top" class="wrap hero">
+  <div class="hero-copy">
+    <p class="eyebrow">Muhammad Hussain · Web Developer</p>
+    <h1>I build clean, fast websites and web apps.</h1>
+    <p class="lead">Helping founders and teams turn ideas into clear, responsive, and reliable products on the web.</p>
+    <div class="row"><a href="#work" class="btn accent">View My Work ↓</a><button class="btn ghost" data-contact>Let's Talk ↗</button></div>
+  </div>
+  <figure class="hero-img"><img src="images/hero.jpg" alt="Portfolio hero image" width="900" height="800" fetchpriority="high"></figure>
+</section>
+
+<section id="work" class="wrap sec">
+  <div class="sec-head">
+    <div><p class="eyebrow">Selected Work</p><h2>Web projects built for speed and clarity</h2></div>
+    <div class="tabs" id="tabs" role="tablist" aria-label="Filter projects"></div>
+  </div>
+  <div class="grid" id="grid"></div>
+</section>
+
+<section id="about" class="wrap sec about">
+  <div class="about-img"><img src="images/about.jpg" alt="Portrait of Muhammad Hussain" loading="lazy" width="640" height="400">
+    <p class="name">Muhammad Hussain</p><p class="muted sm">@hussain · Remote · Worldwide</p></div>
+  <div>
+    <p class="eyebrow">About</p><h2>Hello, I'm Hussain.</h2>
+    <p class="muted">I'm a web developer who enjoys turning ideas into useful, responsive websites. This portfolio showcases projects I've designed and built, with a focus on clear user experiences and practical functionality.</p>
+    <div class="skills" aria-label="Skills">
+      <h3>Skills</h3>
+      <div class="sk"><h4>Web Development</h4><ul><li>HTML5</li><li>CSS3</li><li>JavaScript</li><li>Responsive Design</li><li>GitHub Pages</li><li>WhatsApp Integration</li></ul></div>
+      <div class="sk"><h4>UI/UX Design</h4><ul><li>Layout &amp; Visual Design</li><li>Mobile-First Design</li><li>Prototyping</li><li>Design Systems</li></ul></div>
+      <div class="sk"><h4>AI Automation</h4><ul><li>Workflow Automation</li><li>AI Tools &amp; Prompting</li><li>API Integration</li></ul></div>
+      <div class="sk soft"><h4>How I work</h4><ul><li>Communication</li><li>Problem Solving</li><li>Fast Learner</li><li>Client-Focused</li></ul></div>
+    </div>
+    <div class="row"><a class="btn outline" href="https://github.com/MuhammadHussain25" target="_blank" rel="noreferrer">GitHub ↗</a><a class="btn outline" href="https://www.linkedin.com/in/muhammad-hussain-khalid-066128430/" target="_blank" rel="noreferrer">LinkedIn ↗</a></div>
+  </div>
+</section>
+
+<section id="contact" class="wrap sec">
+  <div class="card contact">
+    <div><p class="eyebrow">Available for new projects</p><h2>Have an idea? Let's discuss.</h2>
+      <p class="muted">Tell me what you're trying to achieve. I'll reply within 24 hours with a clear, honest plan.</p>
+      <p class="muted sm">Prefer direct email?</p>
+      <p><a class="mail" href="mailto:hussainwork25@gmail.com">hussainwork25@gmail.com</a> <button class="btn outline sm" id="copy">Copy</button></p></div>
+    <form id="form" novalidate><input type="checkbox" name="botcheck" tabindex="-1" autocomplete="off" style="display:none" aria-hidden="true">
+      <div class="chips"><span class="muted sm">Quick start:</span>
+        <button type="button" data-t="Hi Hussain, I have a new web app idea and would love to explore scope and timeline.">Build a new web app</button>
+        <button type="button" data-t="Hi Hussain, our current website feels slow or dated—can we discuss a refresh?">Upgrade an existing site</button>
+        <button type="button" data-t="Hi Hussain, we need an experienced React/TypeScript developer to join an upcoming sprint.">Frontend help</button></div>
+      <div class="two"><label>Your Name<input name="name" placeholder="Alex Morgan"></label><label>Email Address<input name="email" type="email" placeholder="alex@company.com"></label></div>
+      <label>What are we building?<textarea name="message" rows="4" placeholder="Share a quick summary of your goals or timeline..."></textarea></label>
+      <p class="err" role="alert" hidden></p>
+      <button class="btn accent" type="submit">Start the Conversation ➤</button>
+    </form>
+  </div>
+</section>
+</main>
+
+<footer class="foot"><div class="wrap foot-in">
+  <div><a href="#top" class="brand">hussain</a><p class="muted sm">Muhammad Hussain — Web Developer.</p></div>
+  <p class="muted sm">© 2026 Hussain Khalid · <a href="#top">Back to top ↑</a></p>
+</div></footer>
+
+<div class="modal" id="modal" hidden role="dialog" aria-modal="true"><div class="panel" id="panel"></div></div>
+<div class="modal drawer" id="drawer" hidden role="dialog" aria-modal="true"><div class="panel">
+  <button class="icon close" data-close aria-label="Close">✕</button>
+  <h2>Get in Touch</h2>
+  <form id="form2" novalidate><input type="checkbox" name="botcheck" tabindex="-1" autocomplete="off" style="display:none" aria-hidden="true">
+    <label>Name<input name="name"></label><label>Email<input name="email" type="email"></label>
+    <label>Message<textarea name="message" rows="5"></textarea></label>
+    <p class="err" role="alert" hidden></p><button class="btn accent" type="submit">Send Inquiry ➤</button>
+  </form></div></div>
+<script src="js/main.js"></script>
+</body>
+</html>
